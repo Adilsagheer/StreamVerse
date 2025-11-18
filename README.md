@@ -4,7 +4,7 @@
 [![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20TypeScript-61DAFB)](https://reactjs.org/)
 [![Backend](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-68A063)](https://nodejs.org/)
 [![Database](https://img.shields.io/badge/Database-MongoDB-47A248)](https://mongodb.com/)
-[![Auth](https://img.shields.io/badge/Auth-Firebase-FFA611)](https://firebase.google.com/)
+[![Auth](https://img.shields.io/badge/Auth-Firebase-FFA611)](https://firebase.google.com/) 
 
 A modern, full-stack video sharing platform inspired by YouTube, built with React, TypeScript, Node.js, and MongoDB. StreamVerse provides a complete video streaming experience with user authentication, video uploads, comments, subscriptions, and more.
 
@@ -316,6 +316,8 @@ If you have any questions or need help, please:
 - Join our community discussions
 
 ---
+<img width="1438" height="683" alt="Screenshot 2025-11-18 at 11 13 51 AM" src="https://github.com/user-attachments/assets/3527a92e-6d1a-449d-9c24-f25eb08695d3" />
+<img width="1440" height="684" alt="Screenshot 2025-11-18 at 11 14 17 AM" src="https://github.com/user-attachments/assets/3fdb4008-fa44-4ad8-b11a-202f98d49688" />
 
 <div align="center">
   <h3>⭐ If you found this project helpful, please give it a star! ⭐</h3>
