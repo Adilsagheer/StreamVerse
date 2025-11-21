@@ -18,7 +18,7 @@ router.get('/', verifyFirebaseToken, async (req, res) => {
 
     const notifications = await Notification.find({ recipient: user._id })
       .populate('sender', 'displayName username profilePicture')
-      .populate('video', 'title thumbnailUrl')
+      .populate('video', 'title thumbnailUrl') 
       .sort({ createdAt: -1 })
       .skip(skip)
       .limit(limit);
